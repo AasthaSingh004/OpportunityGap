@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Smart India Hackathon">
+  <rect width="64" height="64" rx="12" fill="#FFF7ED" stroke="#FED7AA" stroke-width="2"/>
+  <path d="M12 18h40v6H12z" fill="#EA580C"/>
+  <path d="M12 29h40v6H12z" fill="#132238"/>
+  <path d="M12 40h40v6H12z" fill="#15803D"/>
+  <rect x="20" y="21" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#132238" stroke-width="2"/>
+  <text x="32" y="36" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#132238">SIH</text>
+</svg>

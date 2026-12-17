@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AICTE">
+  <rect width="64" height="64" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+  <circle cx="32" cy="26" r="14" fill="none" stroke="#1E3A8A" stroke-width="2.5"/>
+  <circle cx="32" cy="26" r="5" fill="#D97706"/>
+  <path d="M32 12v28M18 26h28M22 16l20 20M42 16L22 36" stroke="#1E3A8A" stroke-width="1.4" opacity="0.65"/>
+  <text x="32" y="54" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#1E3A8A">AICTE</text>
+</svg>

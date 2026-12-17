@@ -1,0 +1,1470 @@
+[
+  {
+    "name": "Alstom",
+    "tier": "Core",
+    "sector": "Rail & Transportation",
+    "ctc": 6.8,
+    "selects": 30.0,
+    "notConverted": null,
+    "skills": [
+      "Mechanical/Electrical fundamentals",
+      "Linux",
+      "Communication",
+      "Teamwork"
+    ],
+    "source": "Verified: careers page / listing",
+    "cutoff": 6.0
+  },
+  {
+    "name": "Infosys - II",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 4.25,
+    "selects": 19.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Problem solving",
+      "Programming (general)",
+      "Communication"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": 6.5
+  },
+  {
+    "name": "Lumos Learning",
+    "tier": "Mass",
+    "sector": "Edtech",
+    "ctc": 6.0,
+    "selects": 15.0,
+    "notConverted": null,
+    "skills": [
+      "Programming (general)",
+      "Communication",
+      "Coding tests",
+      "Technical drawing interpretation"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Ultimate Kronos Group",
+    "tier": "Dream",
+    "sector": "HR Software",
+    "ctc": 13.5,
+    "selects": 14.0,
+    "notConverted": null,
+    "skills": [
+      "Java",
+      "Python",
+      "C/C++",
+      "JavaScript",
+      "Data Structures & Algorithms",
+      "OOP & Design Patterns",
+      "SQL / Relational DB",
+      "REST / APIs",
+      "Microservices",
+      "Git",
+      "Agile",
+      "Cloud (AWS/Azure/GCP)",
+      "Problem solving",
+      "Communication"
+    ],
+    "source": "Verified: careers page / listing",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Schneider Electric",
+    "tier": "Dream",
+    "sector": "Electrical Equipment",
+    "ctc": 12.0,
+    "selects": 13.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Communication",
+      "Engineering calculations",
+      "FMEA / quality tools",
+      "Manufacturing processes",
+      "Mechanical/Electrical fundamentals",
+      "Medium-voltage switchgear knowledge",
+      "Self-driven / initiative",
+      "Statistics & metrology",
+      "Technical drawing interpretation"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Halodoc",
+    "tier": "Dream",
+    "sector": "Healthtech",
+    "ctc": 12.4,
+    "selects": 11.0,
+    "notConverted": null,
+    "skills": [
+      "Distributed systems",
+      "Python",
+      "Testing & QA",
+      "Networking (TCP/IP, OSI)",
+      "Linux"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": null
+  },
+  {
+    "name": "Lowes",
+    "tier": "Dream",
+    "sector": "Retail Technology",
+    "ctc": 18.0,
+    "selects": 11.0,
+    "notConverted": null,
+    "skills": [
+      "Big Data",
+      "Cloud (AWS/Azure/GCP)",
+      "Python",
+      "CS Fundamentals",
+      "CI/CD",
+      "Security",
+      "Communication",
+      "Problem solving",
+      "Agile",
+      "SQL / Relational DB",
+      "Teamwork",
+      "Adaptability",
+      "SDLC"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.7
+  },
+  {
+    "name": "TCS Ninja",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 3.6,
+    "selects": 10.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Programming (general)",
+      "Coding tests",
+      "Communication"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": null
+  },
+  {
+    "name": "A.P. Moller Maersk",
+    "tier": "Dream",
+    "sector": "Logistics & Shipping",
+    "ctc": 10.83,
+    "selects": 9.0,
+    "notConverted": null,
+    "skills": [
+      ".NET",
+      "CS Fundamentals",
+      "Programming (general)"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Cariad India",
+    "tier": "Dream",
+    "sector": "Automotive Software",
+    "ctc": 8.0,
+    "selects": 9.0,
+    "notConverted": null,
+    "skills": [
+      "Communication",
+      "Operating Systems",
+      "SQL / Relational DB",
+      "Problem solving",
+      "C/C++"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 8.0
+  },
+  {
+    "name": "Oracle",
+    "tier": "Dream",
+    "sector": "Enterprise Software",
+    "ctc": 10.0,
+    "selects": 9.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Problem solving",
+      "Big Data",
+      "Agile",
+      "Python",
+      "SQL / Relational DB",
+      "Java",
+      "Cloud (AWS/Azure/GCP)",
+      "CS Fundamentals",
+      "Security",
+      "Communication",
+      "SDLC",
+      "Go",
+      "Adaptability",
+      "CI/CD",
+      "Teamwork"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Texas Instruments",
+    "tier": "Open Dream",
+    "sector": "Semiconductors",
+    "ctc": 27.0,
+    "selects": 9.0,
+    "notConverted": null,
+    "skills": [
+      "C/C++",
+      "ASSEMBLY",
+      "Embedded Systems",
+      "RTOS",
+      "HARDWARE INTERFACES (UART/SPI/I2C)",
+      "DEBUGGING",
+      "Networking (TCP/IP, OSI)",
+      "ANALOG CIRCUIT DESIGN",
+      "IC LAYOUT (CADENCE)",
+      "LABVIEW / TESTSTAND"
+    ],
+    "source": "Verified: careers page / listing",
+    "cutoff": 7.7
+  },
+  {
+    "name": "Amadeus Labs",
+    "tier": "Dream",
+    "sector": "Travel Technology",
+    "ctc": 12.6,
+    "selects": 7.0,
+    "notConverted": null,
+    "skills": [
+      "Adaptability",
+      "Python",
+      "Cloud (AWS/Azure/GCP)",
+      "Teamwork",
+      "CI/CD",
+      "CS Fundamentals",
+      "Agile",
+      "Problem solving",
+      "Security",
+      "Java",
+      "SQL / Relational DB",
+      "Big Data",
+      "SDLC",
+      "Go",
+      "Communication"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.1
+  },
+  {
+    "name": "Aptiv",
+    "tier": "Dream",
+    "sector": "Automotive Technology",
+    "ctc": 8.5,
+    "selects": 6.0,
+    "notConverted": 2.0,
+    "skills": [
+      "C/C++",
+      "JavaScript",
+      "Data Structures & Algorithms",
+      "CI/CD",
+      "Communication",
+      "Problem solving",
+      "Embedded Systems",
+      "Python"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 8.0
+  },
+  {
+    "name": "SAP Labs",
+    "tier": "Open Dream",
+    "sector": "Enterprise Software",
+    "ctc": 23.5,
+    "selects": 6.0,
+    "notConverted": null,
+    "skills": [
+      "Python",
+      "Distributed systems",
+      "Git",
+      "OOP & Design Patterns",
+      "Java",
+      "Big Data",
+      "Communication",
+      "Teamwork",
+      "Adaptability",
+      "CI/CD",
+      "Problem solving",
+      "concurrency & multithreading",
+      "C/C++",
+      "Microservices",
+      "REST / APIs",
+      "Testing & QA",
+      "docker / kubernetes",
+      "infrastructure as code",
+      "Security",
+      "nosql",
+      "enterprise apps (erp/crm)",
+      "Go",
+      "SQL / Relational DB",
+      "Cloud (AWS/Azure/GCP)"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 7.5
+  },
+  {
+    "name": "TheMathCompany",
+    "tier": "Core",
+    "sector": "Analytics & AI Consulting",
+    "ctc": 5.5,
+    "selects": 6.0,
+    "notConverted": null,
+    "skills": null,
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.0
+  },
+  {
+    "name": "Big Basket",
+    "tier": "Dream",
+    "sector": "E-commerce",
+    "ctc": 9.5,
+    "selects": 5.0,
+    "notConverted": 2.0,
+    "skills": [
+      "C/C++",
+      "Self-driven / initiative",
+      "Python",
+      "LABVIEW / TESTSTAND",
+      "C#",
+      "Problem solving"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Fidelity Investments",
+    "tier": "Dream",
+    "sector": "Financial Services",
+    "ctc": 12.0,
+    "selects": 5.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Python",
+      "CS Fundamentals",
+      "Security",
+      "Go",
+      "SDLC",
+      "Big Data",
+      "Communication",
+      "SQL / Relational DB",
+      "CI/CD",
+      "Agile",
+      "Teamwork",
+      "Adaptability",
+      "Problem solving",
+      "Cloud (AWS/Azure/GCP)",
+      "Java"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Incture",
+    "tier": "Core",
+    "sector": "IT Services",
+    "ctc": 8.0,
+    "selects": 5.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Coding tests",
+      "Communication"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "JPMC (CFG)",
+    "tier": "Dream",
+    "sector": "Financial Services",
+    "ctc": 17.0,
+    "selects": 5.0,
+    "notConverted": null,
+    "skills": [
+      "Adaptability",
+      "Agile",
+      "Big Data",
+      "CI/CD",
+      "CS Fundamentals",
+      "Cloud (AWS/Azure/GCP)",
+      "Communication",
+      "Go",
+      "Java",
+      "Problem solving",
+      "Python",
+      "SDLC",
+      "SQL / Relational DB",
+      "Security",
+      "Teamwork"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Nokia",
+    "tier": "Core",
+    "sector": "Telecom Equipment",
+    "ctc": 8.2,
+    "selects": 5.0,
+    "notConverted": null,
+    "skills": [
+      "Linux",
+      "Communication",
+      "Mechanical/Electrical fundamentals"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.6
+  },
+  {
+    "name": "Samsung",
+    "tier": "Open Dream",
+    "sector": "Consumer Electronics",
+    "ctc": 21.0,
+    "selects": 5.0,
+    "notConverted": null,
+    "skills": [
+      "SDLC",
+      "Communication",
+      "Teamwork",
+      "Problem solving",
+      "Operating Systems",
+      "C/C++"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Applied Materials",
+    "tier": "Dream",
+    "sector": "Semiconductor Equipment",
+    "ctc": 13.9,
+    "selects": 4.0,
+    "notConverted": 3.0,
+    "skills": [
+      "Linux",
+      "C/C++",
+      "Problem solving",
+      "Communication",
+      "Data Structures & Algorithms",
+      "Embedded Systems",
+      "CI/CD",
+      "Cloud (AWS/Azure/GCP)",
+      "Networking (TCP/IP, OSI)",
+      "JavaScript",
+      "Python"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "HashedIn",
+    "tier": "Dream",
+    "sector": "IT Services",
+    "ctc": 8.1,
+    "selects": 4.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Coding tests",
+      "Aptitude (quant, verbal, logical)",
+      "Communication"
+    ],
+    "source": "Unknown",
+    "cutoff": null
+  },
+  {
+    "name": "Hewlett Packard Enterprise (HPE)",
+    "tier": "Dream",
+    "sector": "Enterprise IT & Cloud",
+    "ctc": 17.5,
+    "selects": 4.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Programming (general)",
+      "Communication",
+      "Aptitude (quant, verbal, logical)"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 8.0
+  },
+  {
+    "name": "National Instruments",
+    "tier": "Dream",
+    "sector": "Test & Measurement",
+    "ctc": 12.0,
+    "selects": 4.0,
+    "notConverted": 0.0,
+    "skills": [
+      "C#",
+      "C/C++",
+      "Communication",
+      "LABVIEW / TESTSTAND",
+      "Linux",
+      "Problem solving",
+      "Python",
+      "Self-driven / initiative"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.0
+  },
+  {
+    "name": "OIT Dharmayana",
+    "tier": "Startup",
+    "sector": "Not classified",
+    "ctc": 7.5,
+    "selects": 4.0,
+    "notConverted": null,
+    "skills": [
+      "Programming (general)",
+      "CS Fundamentals"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": null
+  },
+  {
+    "name": "OneTrust",
+    "tier": "Dream",
+    "sector": "Privacy & Security Software",
+    "ctc": 9.0,
+    "selects": 4.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Teamwork",
+      "Embedded Systems",
+      "OOP & Design Patterns",
+      "Linux",
+      "Data Structures & Algorithms",
+      "Operating Systems",
+      "SDLC",
+      "Problem solving"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 8.0
+  },
+  {
+    "name": "TVS Motors",
+    "tier": "Core",
+    "sector": "Automotive",
+    "ctc": 10.0,
+    "selects": 4.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Teamwork",
+      "Mechanical/Electrical fundamentals"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.0
+  },
+  {
+    "name": "Tejas Networks",
+    "tier": "Dream",
+    "sector": "Telecom Equipment",
+    "ctc": 10.0,
+    "selects": 4.0,
+    "notConverted": null,
+    "skills": [
+      "Engineering calculations",
+      "Communication",
+      "Statistics & metrology",
+      "Mechanical/Electrical fundamentals",
+      "Self-driven / initiative",
+      "Manufacturing processes",
+      "FMEA / quality tools",
+      "Medium-voltage switchgear knowledge",
+      "Technical drawing interpretation"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Transunion",
+    "tier": "Dream",
+    "sector": "Credit & Analytics",
+    "ctc": 8.0,
+    "selects": 4.0,
+    "notConverted": null,
+    "skills": [
+      "Programming (general)",
+      "Aptitude (quant, verbal, logical)",
+      "Problem solving"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Western Digital",
+    "tier": "Dream",
+    "sector": "Data Storage",
+    "ctc": 14.5,
+    "selects": 4.0,
+    "notConverted": null,
+    "skills": [
+      "Distributed systems",
+      "Teamwork",
+      "Networking (TCP/IP, OSI)",
+      "Python",
+      "Testing & QA",
+      "Linux"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Akamai Technologies",
+    "tier": "Dream",
+    "sector": "Cloud & Networking",
+    "ctc": 18.0,
+    "selects": 3.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Distributed systems",
+      "Linux",
+      "Networking (TCP/IP, OSI)",
+      "Python",
+      "Teamwork",
+      "Testing & QA"
+    ],
+    "source": "Verified: job description",
+    "cutoff": null
+  },
+  {
+    "name": "Anora Labs",
+    "tier": "Core",
+    "sector": "Not classified",
+    "ctc": 6.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Communication",
+      "REST / APIs",
+      "Problem solving",
+      "JavaScript",
+      "Agile",
+      "C/C++",
+      "Data Structures & Algorithms",
+      "Java",
+      "SQL / Relational DB",
+      "Python",
+      "Cloud (AWS/Azure/GCP)",
+      "Microservices"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "DevRev",
+    "tier": "Dream",
+    "sector": "Software / AI",
+    "ctc": 12.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Git",
+      "Communication",
+      "REST / APIs",
+      "Problem solving",
+      "Agile",
+      "Data Structures & Algorithms",
+      "SQL / Relational DB",
+      "JavaScript",
+      "Microservices",
+      "OOP & Design Patterns",
+      "Java",
+      "Cloud (AWS/Azure/GCP)"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 8.0
+  },
+  {
+    "name": "Dish Network Technologies",
+    "tier": "Dream",
+    "sector": "Telecom & Media",
+    "ctc": 8.6,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "C#",
+      "Python",
+      "Self-driven / initiative",
+      "Problem solving",
+      "LABVIEW / TESTSTAND"
+    ],
+    "source": "Verified: careers page / listing",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Havells",
+    "tier": "Dream",
+    "sector": "Electricals",
+    "ctc": 8.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "C/C++",
+      "Data Structures & Algorithms",
+      "SQL / Relational DB",
+      "Operating Systems",
+      "SDLC",
+      "Teamwork",
+      "Problem solving"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 7.0
+  },
+  {
+    "name": "LG Soft India",
+    "tier": "Dream",
+    "sector": "Consumer Electronics",
+    "ctc": 7.5,
+    "selects": 3.0,
+    "notConverted": 0.0,
+    "skills": [
+      "C/C++",
+      "Communication",
+      "Data Structures & Algorithms",
+      "Operating Systems",
+      "Problem solving",
+      "SDLC",
+      "SQL / Relational DB",
+      "Teamwork"
+    ],
+    "source": "Verified: job description",
+    "cutoff": null
+  },
+  {
+    "name": "Lam Research - II",
+    "tier": "Dream",
+    "sector": "Semiconductor Equipment",
+    "ctc": 11.4,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Communication",
+      "Technical drawing interpretation",
+      "Statistics & metrology",
+      "Manufacturing processes",
+      "FMEA / quality tools",
+      "Mechanical/Electrical fundamentals",
+      "Self-driven / initiative",
+      "Medium-voltage switchgear knowledge"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 7.0
+  },
+  {
+    "name": "MiQ Digital",
+    "tier": "Dream",
+    "sector": "Ad-tech & Analytics",
+    "ctc": 13.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Big Data",
+      "Teamwork",
+      "Communication",
+      "CI/CD",
+      "Problem solving",
+      "SDLC",
+      "Agile",
+      "Security",
+      "CS Fundamentals"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Moss Adams",
+    "tier": "Dream",
+    "sector": "Accounting & Consulting",
+    "ctc": 10.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Git",
+      "Agile",
+      "JavaScript",
+      "Python",
+      "Communication",
+      "OOP & Design Patterns",
+      "Data Structures & Algorithms",
+      "SQL / Relational DB",
+      "Problem solving",
+      "Java",
+      "Microservices",
+      "REST / APIs",
+      "Cloud (AWS/Azure/GCP)"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "OpenMynz",
+    "tier": "Dream",
+    "sector": "Embedded Software",
+    "ctc": 9.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "C/C++",
+      "Data Structures & Algorithms",
+      "Embedded Systems",
+      "Linux",
+      "ANALOG CIRCUIT DESIGN",
+      "OOP & Design Patterns",
+      "Operating Systems",
+      "Problem solving",
+      "Project / internship experience",
+      "SDLC",
+      "Teamwork"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.4
+  },
+  {
+    "name": "Spense",
+    "tier": "Startup",
+    "sector": "Fintech & Payments",
+    "ctc": 7.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Hackathons / side projects",
+      "User research & personas",
+      "Teamwork",
+      "Design tools (Figma/Adobe XD/Sketch)",
+      "Design portfolio & design thinking",
+      "Visual storytelling / motion"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": null
+  },
+  {
+    "name": "TCS Digital",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 7.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Programming (general)",
+      "Coding tests"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": 6.5
+  },
+  {
+    "name": "TE Connectivity",
+    "tier": "Dream",
+    "sector": "Connectors & Sensors",
+    "ctc": 9.1,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Microservices",
+      "SQL / Relational DB",
+      "Java",
+      "C/C++",
+      "OOP & Design Patterns",
+      "Cloud (AWS/Azure/GCP)",
+      "Communication",
+      "Agile",
+      "Git",
+      "Problem solving",
+      "Python",
+      "REST / APIs",
+      "Data Structures & Algorithms"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": null
+  },
+  {
+    "name": "Zeta Tech",
+    "tier": "Dream",
+    "sector": "Fintech & Payments",
+    "ctc": 16.0,
+    "selects": 3.0,
+    "notConverted": null,
+    "skills": [
+      "Visual storytelling / motion",
+      "Teamwork",
+      "Design portfolio & design thinking",
+      "Prototyping & user flows",
+      "Design tools (Figma/Adobe XD/Sketch)",
+      "Web basics (HTML/CSS/JS)",
+      "Hackathons / side projects"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Aurigo",
+    "tier": "Dream",
+    "sector": "Construction Software",
+    "ctc": 8.0,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "FMEA / quality tools",
+      "Statistics & metrology",
+      "Medium-voltage switchgear knowledge",
+      "Engineering calculations",
+      "Manufacturing processes",
+      "Technical drawing interpretation",
+      "Mechanical/Electrical fundamentals",
+      "Self-driven / initiative",
+      "Communication"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Bosch Limited",
+    "tier": "Core",
+    "sector": "Automotive & Industrial",
+    "ctc": 7.0,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "Communication",
+      "Linux",
+      "Teamwork",
+      "Mechanical/Electrical fundamentals"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Epicor",
+    "tier": "Dream",
+    "sector": "Enterprise Software",
+    "ctc": 9.25,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Problem solving",
+      "Programming (general)"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Infosys",
+    "tier": "Dream",
+    "sector": "IT Services",
+    "ctc": 9.5,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Problem solving",
+      "Programming (general)",
+      "Communication"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Kasmo Digital",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 3.5,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Communication",
+      "Coding tests"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.5
+  },
+  {
+    "name": "Lam Research",
+    "tier": "Dream",
+    "sector": "Semiconductor Equipment",
+    "ctc": 14.8,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": null,
+    "source": "Inferred: similar companies",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Red Bus",
+    "tier": "Dream",
+    "sector": "Travel & Mobility",
+    "ctc": 10.0,
+    "selects": 2.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Linux",
+      "Distributed systems",
+      "Networking (TCP/IP, OSI)",
+      "Python",
+      "Teamwork",
+      "Testing & QA"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 8.0
+  },
+  {
+    "name": "Skit.ai",
+    "tier": "Startup",
+    "sector": "Conversational AI",
+    "ctc": 8.0,
+    "selects": 2.0,
+    "notConverted": null,
+    "skills": [
+      "docker / kubernetes",
+      "Git",
+      "Cloud (AWS/Azure/GCP)",
+      "SQL / Relational DB",
+      "Backend development",
+      "Agile",
+      "E-commerce domain",
+      "CI/CD",
+      "Testing & QA",
+      "FMEA / quality tools",
+      "Go",
+      "Caching (Redis)",
+      "UI/UX sense"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.5
+  },
+  {
+    "name": "Thoughtworks",
+    "tier": "Dream",
+    "sector": "IT Consulting",
+    "ctc": 11.1,
+    "selects": 2.0,
+    "notConverted": 2.0,
+    "skills": [
+      "Linux",
+      "Python",
+      "Networking (TCP/IP, OSI)",
+      "Teamwork",
+      "Distributed systems",
+      "Testing & QA"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "VISA",
+    "tier": "Open Dream",
+    "sector": "Payments",
+    "ctc": 31.0,
+    "selects": 2.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Design tools (Figma/Adobe XD/Sketch)",
+      "User empathy / user-first mindset",
+      "Web basics (HTML/CSS/JS)",
+      "Prototyping & user flows",
+      "Hackathons / side projects"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": null
+  },
+  {
+    "name": "Webknot Technologies",
+    "tier": "Startup",
+    "sector": "Not classified",
+    "ctc": 7.0,
+    "selects": 2.0,
+    "notConverted": 0.0,
+    "skills": [
+      "Coding tests",
+      "Communication",
+      "Programming (general)"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": null
+  },
+  {
+    "name": "Akamai Technologies - IT Support",
+    "tier": "Dream",
+    "sector": "Cloud & Networking",
+    "ctc": 10.0,
+    "selects": 1.0,
+    "notConverted": 0.0,
+    "skills": [
+      "Linux",
+      "Python",
+      "Networking (TCP/IP, OSI)",
+      "Teamwork"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Amagi Media Labs",
+    "tier": "Dream",
+    "sector": "Media Technology",
+    "ctc": 18.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "CI/CD",
+      "CS Fundamentals",
+      "Agile",
+      "Teamwork",
+      "SDLC",
+      "Security",
+      "SQL / Relational DB",
+      "Adaptability",
+      "Python",
+      "Communication",
+      "Cloud (AWS/Azure/GCP)",
+      "Problem solving",
+      "Java",
+      "Go"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": null
+  },
+  {
+    "name": "Azentio",
+    "tier": "Dream",
+    "sector": "Banking & Insurance Software",
+    "ctc": 10.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Communication",
+      "Data Structures & Algorithms",
+      "Java",
+      "OOP & Design Patterns",
+      "Problem solving",
+      "Programming (general)",
+      "Teamwork"
+    ],
+    "source": "Verified: job description",
+    "cutoff": null
+  },
+  {
+    "name": "Capillary Technologies",
+    "tier": "Core",
+    "sector": "Retail & CRM Software",
+    "ctc": 6.5,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Problem solving",
+      "Big Data",
+      "CS Fundamentals",
+      "SDLC",
+      "Teamwork",
+      "Python",
+      "SQL / Relational DB",
+      "Cloud (AWS/Azure/GCP)",
+      "Security",
+      "Adaptability",
+      "Java",
+      "Go",
+      "CI/CD",
+      "Communication",
+      "Agile"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": 6.7
+  },
+  {
+    "name": "CoreEL",
+    "tier": "Core",
+    "sector": "Electronics & Defence",
+    "ctc": 6.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Mechanical/Electrical fundamentals",
+      "Communication",
+      "Linux"
+    ],
+    "source": "Inferred: similar companies",
+    "cutoff": null
+  },
+  {
+    "name": "HPE-II",
+    "tier": "Dream",
+    "sector": "Enterprise IT & Cloud",
+    "ctc": 8.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Embedded Systems",
+      "C/C++",
+      "Operating Systems",
+      "OOP & Design Patterns",
+      "Data Structures & Algorithms",
+      "Linux",
+      "Teamwork"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.4
+  },
+  {
+    "name": "Ingersoll Rand",
+    "tier": "Core",
+    "sector": "Industrial Equipment",
+    "ctc": 7.5,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Mechanical/Electrical fundamentals",
+      "Communication"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 6.3
+  },
+  {
+    "name": "Juspay",
+    "tier": "Open Dream",
+    "sector": "Fintech & Payments",
+    "ctc": 27.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Design portfolio & design thinking",
+      "Design tools (Figma/Adobe XD/Sketch)",
+      "Hackathons / side projects",
+      "Prototyping & user flows",
+      "Teamwork",
+      "User empathy / user-first mindset",
+      "User research & personas",
+      "Visual storytelling / motion",
+      "Web basics (HTML/CSS/JS)"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 8.0
+  },
+  {
+    "name": "London Stock Exchange",
+    "tier": "Dream",
+    "sector": "Financial Services",
+    "ctc": 11.5,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "CS Fundamentals",
+      "Cloud (AWS/Azure/GCP)",
+      "Communication",
+      "CI/CD",
+      "Agile",
+      "Adaptability",
+      "Java",
+      "Problem solving",
+      "Big Data",
+      "Security",
+      "SDLC",
+      "Go"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "Pure Storage",
+    "tier": "Open Dream",
+    "sector": "Data Storage",
+    "ctc": 47.0,
+    "selects": 1.0,
+    "notConverted": 1.0,
+    "skills": [
+      "Web basics (HTML/CSS/JS)",
+      "Hackathons / side projects",
+      "Prototyping & user flows",
+      "Design portfolio & design thinking",
+      "Microsoft Word",
+      "User empathy / user-first mindset",
+      "User research & personas",
+      "Visual storytelling / motion"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.5
+  },
+  {
+    "name": "Roboyo",
+    "tier": "Core",
+    "sector": "Automation Consulting",
+    "ctc": 4.5,
+    "selects": 1.0,
+    "notConverted": 0.0,
+    "skills": [
+      "Linux",
+      "Mechanical/Electrical fundamentals",
+      "Teamwork"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.0
+  },
+  {
+    "name": "ZScaler",
+    "tier": "Open Dream",
+    "sector": "Cybersecurity",
+    "ctc": 24.0,
+    "selects": 1.0,
+    "notConverted": null,
+    "skills": [
+      "Teamwork",
+      "Communication",
+      "Adaptability",
+      "Microservices",
+      "Security",
+      "enterprise apps (erp/crm)",
+      "Big Data",
+      "nosql",
+      "JavaScript",
+      "infrastructure as code",
+      "Java",
+      "concurrency & multithreading",
+      "Cloud (AWS/Azure/GCP)",
+      "Problem solving",
+      "Python",
+      "REST / APIs",
+      "docker / kubernetes",
+      "Go",
+      "Git",
+      "Testing & QA",
+      "C/C++",
+      "Distributed systems",
+      "OOP & Design Patterns"
+    ],
+    "source": "Inferred: sector pattern",
+    "cutoff": 7.1
+  },
+  {
+    "name": "Accenture",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 4.2,
+    "selects": 0.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Programming (general)",
+      "Coding tests",
+      "Communication"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": 6.3
+  },
+  {
+    "name": "Afford Medical Technologies",
+    "tier": "Mass",
+    "sector": "Healthtech Software",
+    "ctc": 5.5,
+    "selects": 0.0,
+    "notConverted": 0.0,
+    "skills": [
+      "Agile",
+      "Backend development",
+      "CI/CD",
+      "Caching (Redis)",
+      "Cloud (AWS/Azure/GCP)",
+      "docker / kubernetes",
+      "E-commerce domain",
+      "Git",
+      "Go",
+      "Microservices",
+      "REST / APIs",
+      "REACT / NEXT.JS",
+      "SQL / Relational DB",
+      "Testing & QA",
+      "UI/UX sense"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 6.5
+  },
+  {
+    "name": "Cisco",
+    "tier": "Open Dream",
+    "sector": "Networking",
+    "ctc": null,
+    "selects": null,
+    "notConverted": 1.0,
+    "skills": [
+      "Adaptability",
+      "Big Data",
+      "C/C++",
+      "CI/CD",
+      "Cloud (AWS/Azure/GCP)",
+      "Communication",
+      "concurrency & multithreading",
+      "Distributed systems",
+      "docker / kubernetes",
+      "enterprise apps (erp/crm)",
+      "Git",
+      "Go",
+      "infrastructure as code",
+      "Java",
+      "JavaScript",
+      "Microservices",
+      "nosql",
+      "OOP & Design Patterns",
+      "Problem solving",
+      "Python",
+      "REST / APIs",
+      "SQL / Relational DB",
+      "Security",
+      "Teamwork",
+      "Testing & QA"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.9
+  },
+  {
+    "name": "Cognizant",
+    "tier": "Mass",
+    "sector": "IT Services",
+    "ctc": 6.75,
+    "selects": 0.0,
+    "notConverted": null,
+    "skills": [
+      "Aptitude (quant, verbal, logical)",
+      "Data Structures & Algorithms",
+      "Coding tests",
+      "Communication"
+    ],
+    "source": "Campus test pattern",
+    "cutoff": null
+  },
+  {
+    "name": "CommScope",
+    "tier": "Dream",
+    "sector": "Networking Equipment",
+    "ctc": 13.0,
+    "selects": 0.0,
+    "notConverted": null,
+    "skills": [
+      "C/C++",
+      "CI/CD",
+      "Cloud (AWS/Azure/GCP)",
+      "Communication",
+      "Data Structures & Algorithms",
+      "Embedded Systems",
+      "JavaScript",
+      "Linux",
+      "Networking (TCP/IP, OSI)",
+      "Problem solving",
+      "Python"
+    ],
+    "source": "Verified: job description",
+    "cutoff": 7.7
+  }
+]

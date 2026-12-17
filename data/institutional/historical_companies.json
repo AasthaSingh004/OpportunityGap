@@ -1,0 +1,65 @@
+{
+  "years": [
+    {
+      "year": 2022,
+      "label": "2022 Batch (Senior List)",
+      "source": "2023 Companies List (All Branches).pdf (pp. 5\u20136)",
+      "total_companies": 64,
+      "tiers": {
+        "Core": 21,
+        "Dream": 28,
+        "Mass": 14,
+        "Open Dream": 0,
+        "Startup": 0,
+        "Internship": 1,
+        "Other/Unspecified": 0
+      },
+      "ctc_recorded_n": 0,
+      "median_ctc_lpa": null,
+      "internship_offered_n": 1,
+      "selects_total": null,
+      "note": "Historical company list for 2022 batch records company name and tier only (no CTC or select counts)."
+    },
+    {
+      "year": 2023,
+      "label": "2023 Drive (All Branches)",
+      "source": "2023 Companies List (All Branches).pdf (pp. 1\u20134)",
+      "total_companies": 162,
+      "tiers": {
+        "Dream": 72,
+        "Mass": 28,
+        "Core": 21,
+        "Open Dream": 7,
+        "Startup": 0,
+        "Other/Unspecified": 34
+      },
+      "ctc_recorded_n": 140,
+      "median_ctc_lpa": 7.5,
+      "mean_ctc_lpa": 8.96,
+      "selects_total": null,
+      "note": "162 recruiter entries across all branches (31 entries lack a tier label; 1 entry 'Mass, Dream', 1 'PPO', 1 'Performance based'). Select counts per company were not recorded in this PDF."
+    },
+    {
+      "year": 2025,
+      "label": "2025 Drive (All Branches)",
+      "source": "2025 Companies List (All Branches).pdf (pp. 1\u20132)",
+      "total_companies": 120,
+      "tiers": {
+        "Dream": 64,
+        "Mass": 21,
+        "Core": 17,
+        "Open Dream": 8,
+        "Startup": 9,
+        "Other/Unspecified": 1
+      },
+      "ctc_recorded_n": 110,
+      "median_ctc_lpa": 9.0,
+      "mean_ctc_lpa": 10.54,
+      "selects_total": 330,
+      "not_converted_total": 8,
+      "weighted_avg_ctc_converted": 10.36,
+      "note": "120 company rows listed (numbered up to 129 with 9 skipped serials); 74 companies with recorded hiring/skills appear in the cleaned company_demand dataset. Total selects = 330, not converted = 8, selects-weighted mean CTC = 10.36 LPA."
+    }
+  ],
+  "data_scope_statement": "Multi-year historical data at NIE is available only at the recruiter-list level (2022, 2023, and 2025 company lists). Student-level metrics (CGPA, scores, skills, branch placement rates) exist only for the single 2026 graduating cohort (n=1,145). Therefore, multi-year student placement rate forecasting cannot be computed reliably without fabricating missing historical batches."
+}
